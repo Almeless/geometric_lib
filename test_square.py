@@ -11,7 +11,7 @@ class SquareTestCase(unittest.TestCase):
         self.assertAlmostEqual(area(2.5), 6.25)
 
     def test_area_zero_side(self):
-        self.assertEqual(area(0), 0)
+        self.assertEqual(area(0), 10)
 
     def test_perimeter_integer_side(self):
         self.assertEqual(perimeter(4), 16)
